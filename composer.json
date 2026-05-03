@@ -1,0 +1,9 @@
+{
+  "name": "openai/school-of-redemption-quiz",
+  "description": "School of Redemption quiz application",
+  "type": "project",
+  "require": {
+    "php": ">=8.0",
+    "phpoffice/phpspreadsheet": "^2.1"
+  }
+}

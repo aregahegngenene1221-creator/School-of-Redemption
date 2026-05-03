@@ -1,0 +1,66 @@
+subject,topic,tag,question_text,option_a,option_b,option_c,option_d,correct_option,marks
+ICT,HTML,Tags,"What does HTML stand for?","Hyper Text Markup Language","High Text Markup Language","Hyperlink Text Main Language","Home Tool Markup Language",A,1
+ICT,HTML,Tags,"Which tag is used for the largest heading?","<h6>","<heading>","<h1>","<head>",C,1
+ICT,HTML,Tags,"Which tag is used to create a paragraph?","<p>","<para>","<text>","<pg>",A,1
+ICT,HTML,Tags,"Which tag is used to insert an image?","<img>","<image>","<pic>","<src>",A,1
+ICT,HTML,Tags,"Which attribute is used for image source?","href","src","link","alt",B,1
+ICT,HTML,Tags,"Which tag creates a hyperlink?","<a>","<link>","<href>","<hyper>",A,1
+ICT,HTML,Tags,"Which attribute defines link destination?","src","href","link","ref",B,1
+ICT,HTML,Tags,"Which tag is used for line break?","<br>","<lb>","<break>","<line>",A,1
+ICT,HTML,Tags,"Which tag is used for bold text?","<b>","<bold>","<strong>","<em>",A,1
+ICT,HTML,Tags,"Which tag is used for italic text?","<i>","<italic>","<em>","<it>",A,1
+ICT,HTML,Tags,"Which tag is used for unordered list?","<ul>","<ol>","<li>","<list>",A,1
+ICT,HTML,Tags,"Which tag is used for ordered list?","<ul>","<ol>","<list>","<li>",B,1
+ICT,HTML,Tags,"Which tag is used for list item?","<li>","<item>","<list>","<ul>",A,1
+ICT,HTML,Tags,"Which tag defines HTML document?","<html>","<body>","<head>","<title>",A,1
+ICT,HTML,Tags,"Which tag contains metadata?","<meta>","<head>","<title>","<info>",B,1
+ICT,HTML,Tags,"Which tag sets page title?","<title>","<head>","<meta>","<name>",A,1
+ICT,HTML,Tags,"Which tag contains visible content?","<body>","<head>","<html>","<title>",A,1
+ICT,HTML,Tags,"Which tag creates a table row?","<tr>","<td>","<table>","<th>",A,1
+ICT,HTML,Tags,"Which tag creates a table cell?","<td>","<tr>","<table>","<th>",A,1
+ICT,HTML,Tags,"Which tag creates a table?","<table>","<tab>","<tr>","<td>",A,1
+ICT,HTML,Tags,"Which tag creates table heading?","<th>","<td>","<tr>","<head>",A,1
+ICT,HTML,Tags,"Which tag is used for forms?","<form>","<input>","<submit>","<field>",A,1
+ICT,HTML,Tags,"Which tag creates input field?","<input>","<text>","<form>","<field>",A,1
+ICT,HTML,Tags,"Which input type is for password?","text","password","hidden","secure",B,1
+ICT,HTML,Tags,"Which tag is used for button?","<button>","<btn>","<click>","<inputbtn>",A,1
+ICT,HTML,Tags,"Which tag creates dropdown list?","<select>","<list>","<dropdown>","<optionlist>",A,1
+ICT,HTML,Tags,"Which tag defines option in dropdown?","<option>","<select>","<list>","<item>",A,1
+ICT,HTML,Tags,"Which tag is used for horizontal line?","<hr>","<line>","<br>","<border>",A,1
+ICT,HTML,Tags,"Which tag defines comment?","<!-- -->","<comment>","//","/* */",A,1
+ICT,HTML,Tags,"Which tag is used for video?","<video>","<media>","<movie>","<vid>",A,1
+ICT,HTML,Tags,"Which tag is used for audio?","<audio>","<sound>","<music>","<mp3>",A,1
+ICT,HTML,Tags,"Which tag defines section?","<section>","<div>","<span>","<part>",A,1
+ICT,HTML,Tags,"Which tag defines division?","<div>","<section>","<block>","<span>",A,1
+ICT,HTML,Tags,"Which tag defines span?","<span>","<div>","<section>","<text>",A,1
+ICT,HTML,Tags,"Which tag is used for emphasis?","<em>","<i>","<strong>","<b>",A,1
+ICT,HTML,Tags,"Which tag defines strong importance?","<strong>","<b>","<important>","<em>",A,1
+ICT,HTML,Tags,"Which tag is used for superscript?","<sup>","<sub>","<up>","<top>",A,1
+ICT,HTML,Tags,"Which tag is used for subscript?","<sub>","<sup>","<down>","<bottom>",A,1
+ICT,HTML,Tags,"Which tag inserts image caption?","<figcaption>","<caption>","<title>","<label>",A,1
+ICT,HTML,Tags,"Which tag groups image and caption?","<figure>","<group>","<imgbox>","<frame>",A,1
+ICT,HTML,Tags,"Which tag defines navigation links?","<nav>","<menu>","<links>","<navigate>",A,1
+ICT,HTML,Tags,"Which tag defines header section?","<header>","<top>","<head>","<section>",A,1
+ICT,HTML,Tags,"Which tag defines footer section?","<footer>","<bottom>","<end>","<foot>",A,1
+ICT,HTML,Tags,"Which tag defines main content?","<main>","<body>","<content>","<section>",A,1
+ICT,HTML,Tags,"Which tag defines article?","<article>","<post>","<blog>","<text>",A,1
+ICT,HTML,Tags,"Which tag defines aside content?","<aside>","<side>","<extra>","<note>",A,1
+ICT,HTML,Tags,"Which tag is used for iframe?","<iframe>","<frame>","<embed>","<window>",A,1
+ICT,HTML,Tags,"Which tag embeds external page?","<iframe>","<embed>","<link>","<src>",A,1
+ICT,HTML,Tags,"Which tag defines script?","<script>","<code>","<js>","<javascript>",A,1
+ICT,HTML,Tags,"Which tag links CSS?","<link>","<style>","<css>","<script>",A,1
+ICT,HTML,Tags,"Which tag defines style?","<style>","<css>","<design>","<format>",A,1
+ICT,HTML,Tags,"Which tag creates checkbox?","<input type='checkbox'>","<checkbox>","<check>","<box>",A,1
+ICT,HTML,Tags,"Which tag creates radio button?","<input type='radio'>","<radio>","<circle>","<select>",A,1
+ICT,HTML,Tags,"Which tag resets form?","<input type='reset'>","<reset>","<clear>","<formreset>",A,1
+ICT,HTML,Tags,"Which tag submits form?","<input type='submit'>","<submit>","<send>","<buttonsubmit>",A,1
+ICT,HTML,Tags,"Which tag defines legend in form?","<legend>","<label>","<caption>","<title>",A,1
+ICT,HTML,Tags,"Which tag defines fieldset?","<fieldset>","<group>","<formset>","<box>",A,1
+ICT,HTML,Tags,"Which tag is used for meta information?","<meta>","<info>","<data>","<headinfo>",A,1
+ICT,HTML,Tags,"Which tag defines base URL?","<base>","<url>","<linkbase>","<root>",A,1
+ICT,HTML,Tags,"Which tag is used for favicon?","<link rel='icon'>","<icon>","<fav>","<imgicon>",A,1
+ICT,HTML,Tags,"Which tag defines HTML5 document type?","<!DOCTYPE html>","<html5>","<doctype html5>","<document>",A,1
+ICT,HTML,Tags,"Which tag defines time?","<time>","<date>","<clock>","<t>",A,1
+ICT,HTML,Tags,"Which tag highlights text?","<mark>","<highlight>","<h>","<em>",A,1
+ICT,HTML,Tags,"Which tag defines abbreviation?","<abbr>","<ab>","<short>","<acronym>",A,1
+ICT,HTML,Tags,"Which tag defines address?","<address>","<addr>","<location>","<place>",A,1
